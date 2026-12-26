@@ -104,4 +104,4 @@ output/             generated artifacts (git-ignored)
 
 ## License
 
-All rights reserved by the repository owner.
+All rights reserved by Paras Pranav (PP Developers). See [LICENSE](LICENSE).
